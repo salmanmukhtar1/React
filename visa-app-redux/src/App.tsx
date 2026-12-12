@@ -4,6 +4,7 @@ import VisaFormPage from "./pages/VisaFormPage";
 import PassportFormPage from "./pages/PassportFormPage";
 import ReviewPage from "./pages/ReviewPage";
 import SuccessPage from "./pages/SuccessPage";
+import UserList from "./pages/UserList";
 
 function App() {
   return (
@@ -41,6 +42,7 @@ function App() {
             <Route path="/passport" element={<PassportFormPage />} />
             <Route path="/review" element={<ReviewPage />} />
             <Route path="/success" element={<SuccessPage />} />
+            <Route path="/users" element={<UserList />} />
           </Routes>
         </div>
       </main>

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 
-export default function HomePage() {
+export default function 
+HomePage() {
   return (
     <div className="bg-white rounded-2xl shadow-lg border border-slate-100 p-8 sm:p-12 text-center">
       <span className="inline-block bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
