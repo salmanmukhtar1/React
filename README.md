@@ -2,7 +2,7 @@
 
 - **Global Visa Portal (`visa-app-redux`):** https://visa-app-redux.vercel.app/
 
-<img width="480" height="540" alt="image" src="https://github.com/user-attachments/assets/1b56e5da-002f-456a-bf77-974e38b4cd02" />
+<img width="480" height="540" alt="image" src="https://github.com/user-attachments/assets/796ec106-2974-4b26-bb2f-75c0f7a20456" />
 
 
 A collection of modern React applications built with TypeScript, Vite, Tailwind CSS, and Redux.
