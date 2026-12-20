@@ -1,39 +1,52 @@
 # React Projects & State Management
 
-- **Global Visa Portal (`visa-app-redux`):** https://visa-app-redux.vercel.app/
+A collection of React applications and practice projects exploring component architecture, routing, and state management with TypeScript, Vite, Tailwind CSS, and Redux.
 
-<img width="475" height="502" alt="image" src="https://github.com/user-attachments/assets/df961b7b-5119-46c9-a514-6730cd7788fb" />
+## Featured Application
 
+### Global Visa Portal — `visa-app-redux`
 
-A collection of modern React applications built with TypeScript, Vite, Tailwind CSS, and Redux.
+A visa application web app using centralized state management.
 
-## Projects Included
+**[Open the live application →](https://visa-app-redux.vercel.app/)**
 
-| Project Folder | Description | Key Technologies |
-| :--- | :--- | :--- |
+<img width="475" height="502" alt="Global Visa Portal application preview" src="https://github.com/user-attachments/assets/df961b7b-5119-46c9-a514-6730cd7788fb" />
+
+## Projects
+
+| Project | Overview | Technologies |
+|---|---|---|
 | `visa-app-redux/` | Visa application web app with centralized global state management | React, Redux, TypeScript, Tailwind CSS |
 | `visa-app/` | Multi-page visa application interface with routing and component state | React, React Router, TypeScript, Tailwind CSS |
 | `Salman-react-app/` | Core React application exploring component architecture and hooks | React, TypeScript, Vite |
-| `practice/my-project/` | Sandbox exercises practicing JSX, props, state, and event handling | React, Vite |
+| `practice/my-project/` | Practice project for JSX, props, state, and event handling | React, Vite |
 
-## Prerequisites
+## Getting Started
 
-- Node.js (v18 or higher)
+### Prerequisites
+
+- Node.js v18 or higher
 - npm
 
-## How to Run Any Project
+### Run a project
 
-1. Navigate into one of the project folders:
+1. Open a terminal in the repository.
+2. Navigate to the project folder you want to run. For example:
+
    ```bash
    cd visa-app-redux
    ```
-2. Install dependencies:
+
+3. Install its dependencies:
+
    ```bash
    npm install
    ```
-3. Start the local development server:
+
+4. Start the development server:
+
    ```bash
    npm run dev
    ```
 
-   
+Each project should be run from its own folder, using the scripts defined in that project's `package.json`.
