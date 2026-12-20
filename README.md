@@ -1,52 +1,33 @@
-# React Projects & State Management
+# React Projects
 
-A collection of React applications and practice projects exploring component architecture, routing, and state management with TypeScript, Vite, Tailwind CSS, and Redux.
+This repository is where I've been working with React through a few different applications and smaller exercises. The projects cover components, routing, and managing application state.
 
-## Featured Application
+## The visa applications
 
-### Global Visa Portal — `visa-app-redux`
+### `visa-app-redux`
 
-A visa application web app using centralized state management.
+A visa application interface with centralized state management using Redux.
 
-**[Open the live application →](https://visa-app-redux.vercel.app/)**
+[View the live Global Visa Portal](https://visa-app-redux.vercel.app/)
 
 <img width="475" height="502" alt="Global Visa Portal application preview" src="https://github.com/user-attachments/assets/df961b7b-5119-46c9-a514-6730cd7788fb" />
 
-## Projects
+### Other projects
 
-| Project | Overview | Technologies |
-|---|---|---|
-| `visa-app-redux/` | Visa application web app with centralized global state management | React, Redux, TypeScript, Tailwind CSS |
-| `visa-app/` | Multi-page visa application interface with routing and component state | React, React Router, TypeScript, Tailwind CSS |
-| `Salman-react-app/` | Core React application exploring component architecture and hooks | React, TypeScript, Vite |
-| `practice/my-project/` | Practice project for JSX, props, state, and event handling | React, Vite |
+- `visa-app/` — a multi-page visa application interface using React Router and component state.
+- `Salman-react-app/` — practice with React components and hooks.
+- `practice/my-project/` — smaller exercises with JSX, props, state, and events.
 
-## Getting Started
+## Running a project
 
-### Prerequisites
+You'll need Node.js 18 or later and npm.
 
-- Node.js v18 or higher
-- npm
+For example, to run the Redux visa app:
 
-### Run a project
+```bash
+cd visa-app-redux
+npm install
+npm run dev
+```
 
-1. Open a terminal in the repository.
-2. Navigate to the project folder you want to run. For example:
-
-   ```bash
-   cd visa-app-redux
-   ```
-
-3. Install its dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-Each project should be run from its own folder, using the scripts defined in that project's `package.json`.
+Run the commands from the folder for the project you want to work on. Each project has its own dependencies and scripts.
