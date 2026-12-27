@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #1b1b1b;
+}
+
+nav a {
+  margin-right: 15px;
+}
+
+a {
+  color: #185abc;
+}
+
+.demo {
+  border: 2px solid #3079ed;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+button,
+input {
+  font: inherit;
+  padding: 6px 12px;
+}

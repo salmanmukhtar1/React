@@ -1,6 +1,6 @@
 # React Projects
 
-This repository is where I've been working with React through a few different applications and smaller exercises. The projects cover components, routing, and managing application state.
+This repository is where I've been working with React through a few different applications and smaller exercises. The projects cover components, routing, and managing application state. There are also two apps with lessons about modern React and Next.js.
 
 ## The visa applications
 
@@ -18,9 +18,36 @@ A visa application interface with centralized state management using Redux.
 - `Salman-react-app/` — practice with React components and hooks.
 - `practice/my-project/` — smaller exercises with JSX, props, state, and events.
 
+## Lessons
+
+### `react-lessons`
+
+One Vite and TypeScript app with twelve lessons in `src/lessons/`. Choose a lesson in the menu and read its code next to it:
+
+1. Component architecture
+2. State, effects, refs, and the rules of hooks
+3. Custom hooks
+4. Context and useReducer
+5. Rendering, reconciliation, and component identity
+6. Performance, transitions, and profiling
+7. Suspense, lazy loading, and error boundaries
+8. State architecture
+9. Redux Toolkit
+10. Server state with RTK Query
+11. Testing components
+12. Front-end architecture
+
+### `nextjs-lessons`
+
+Next.js with the App Router: routing and layouts, Server and Client Components, rendering strategies, Server Actions, Route Handlers, metadata, and deployment. Start with `app/page.tsx`. It says in which order to read the files.
+
+## How a lesson works
+
+The lessons have the same steps: what you will learn, an explanation, examples, the expected result, common mistakes, exercises, and a checklist. The checklists are empty on purpose. Tick a point only when you can really do it.
+
 ## Running a project
 
-You'll need Node.js 18 or later and npm.
+You'll need Node.js and npm. The older projects need version 18 or later, the two lesson apps need 22.13 or later.
 
 For example, to run the Redux visa app:
 
@@ -30,4 +57,4 @@ npm install
 npm run dev
 ```
 
-Run the commands from the folder for the project you want to work on. Each project has its own dependencies and scripts.
+Run the commands from the folder for the project you want to work on. Each project has its own dependencies and scripts. In `react-lessons`, `npm test` runs the component tests.
